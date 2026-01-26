@@ -138,4 +138,25 @@ GPIB/RS232 介面使用說明(IEEE-488.2)
 
 範例說明:回覆“101”表示主機記憶體的儲存容量為100組(101-1)。
 
+### 數值換算解析
+
+儀器透過 SCPI 指令回傳時，通常使用標準單位（Base Units），即歐姆 (\(\mathbf{\Omega }\)) 與安培 (\(\mathbf{A}\))。 
+
+第一項：GB (接地阻抗) 測試值回傳值：\(+1.630000\text{E}-02\)換算：\(1.63\times 10^{-2}=0.0163\ \mathbf{\Omega }\)轉為毫歐姆：\(0.0163\times 1000=\mathbf{16.3\ m\Omega }\) (與儀器完全一致)
+
+第二項：AC (耐壓) 漏電流值回傳值：\(+4.670000\text{E}-03\)換算：\(4.67\times 10^{-3}=0.00467\ \mathbf{A}\)轉為毫安培：\(0.00467\times 1000=\mathbf{4.67\ mA}\) (與儀器完全一致) 
+
+這是工業級儀器的標準作法，稱為 Scientific Notation (科學記號)。
+
+其優點在於： 不因單位縮放而改變格式：無論量測到的是 \(\mu \text{A}\) 還是 \(\text{mA}\)，格式始終保持為 \(\text{E}\) 加減位數，方便程式（如 C# 的 double.Parse）解析。精確度高：提供的小數點位數遠多於螢幕顯示，有利於更精密的數據分析。 
+
+在您的 DataParser.cs 中，建議統一使用 * 1000 來將這些數值轉為產線慣用的單位：
+
+```
+範例：解析第一個數值並轉為 mΩ
+double gbValue = double.Parse(parts[0], System.Globalization.NumberStyles.Float) * 1000;
+// 範例：解析第二個數值並轉為 mA
+double acValue = double.Parse(parts[1], System.Globalization.NumberStyles.Float) * 1000;
+```
+
 [TC_19032-P_UserManual_202312 2.pdf](https://github.com/user-attachments/files/24851530/TC_19032-P_UserManual_202312.2.pdf)

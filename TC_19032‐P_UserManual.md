@@ -160,3 +160,19 @@ double acValue = double.Parse(parts[1], System.Globalization.NumberStyles.Float)
 ```
 
 [TC_19032-P_UserManual_202312 2.pdf](https://github.com/user-attachments/files/24851530/TC_19032-P_UserManual_202312.2.pdf)
+
+
+剛剛實際操作了一下機台，目前基本的功能已經熟悉，也大概確認手冊中有那些指令是需要的了
+ 
+以下是我跟靖遠討論的程式操作介面:
+人員刷機台ISN→人員接線測試hipot→讀出結果與值
+→若Fail 選取TEST AGAIN (LOG存本地端、上傳按鈕反白)
+→游標回ISN 重新刷ISN測試
+→若pass 讀出結果與值 選取上傳按鈕
+(上傳至SFIS、本地FTP、本地端LOG)
+ 
+由於我們發現當機台處在「RS232遠程控制」的情況下，人員是不能手動介入的，因此我跟靖遠討論後，想要就以下的問題詢問廠商，可以嗎?謝謝
+如何用程式抓到TEST ITEM(TEST-M009-JIM)?
+Remote和Local切換
+如何用程式切換TEST ITEM?(模擬在local mode時，按下MENU->Memory->選擇TEST ITEM->RECALL->enter->MENU->TEST)
+ 

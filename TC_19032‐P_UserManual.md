@@ -162,10 +162,4 @@ double acValue = double.Parse(parts[1], System.Globalization.NumberStyles.Float)
 [TC_19032-P_UserManual_202312 2.pdf](https://github.com/user-attachments/files/24851530/TC_19032-P_UserManual_202312.2.pdf)
 
 
-術部您好：
-我方正開發 19032 自動化系統，測試時遇到以下指令限制，請協助指引正確語法：
-項目查詢：如何透過指令讀取當前載入的 Memory 名稱（如 TEST-M009）？
-程序切換：如何透過指令切換 Memory 存檔？實測 *RCL 1 無法運作，是否有其他對應指令？
-控制權釋放：當儀器處於 Remote 模式時，除了手點面板 [LOCAL] 鍵外，是否有 RS-232 指令可將儀器主動切回 Local 模式？
-以上再請協助回覆，或提供完整的 Programming Guide 指令手冊。感謝！
- 
+<img width="574" height="573" alt="{D3CA6C87-9A1F-43A7-8BFB-EB0AE0D783AE}" src="https://github.com/user-attachments/assets/e9504679-9d77-49db-a970-851322b2f3fb" />

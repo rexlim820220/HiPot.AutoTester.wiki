@@ -163,4 +163,8 @@ double acValue = double.Parse(parts[1], System.Globalization.NumberStyles.Float)
 
 [執行緒與行程比較.pdf](https://github.com/user-attachments/files/25673563/default.pdf)
 
+<img width="575" height="734" alt="image" src="https://github.com/user-attachments/assets/a0cdcea9-637d-4405-b9ea-f2412e53bf57" />
+
+<img width="575" height="734" alt="image" src="https://github.com/user-attachments/assets/5628f0bb-8f9f-4f66-9639-c9e3af18ee6d" />
+
 

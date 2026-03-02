@@ -161,4 +161,5 @@ double acValue = double.Parse(parts[1], System.Globalization.NumberStyles.Float)
 
 [TC_19032-P_UserManual_202312 2.pdf](https://github.com/user-attachments/files/24851530/TC_19032-P_UserManual_202312.2.pdf)
 
+<img width="1198" height="500" alt="image" src="https://github.com/user-attachments/assets/fb2628c0-9aa2-4a29-9e48-61873ebef3a2" />
 

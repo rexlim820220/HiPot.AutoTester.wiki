@@ -173,3 +173,7 @@ double acValue = double.Parse(parts[1], System.Globalization.NumberStyles.Float)
 
 image 1/1 /home/wayneyang/Public/python/my_research_app/peppers.png: 480x640 1 orange, 47.7ms
 Speed: 2.0ms preprocess, 47.7ms inference, 1.0ms postprocess per image at shape (1, 3, 480, 640)
+
+https://github.com/user-attachments/assets/3a7df155-fe96-4351-a685-cd0d84b08c84
+
+

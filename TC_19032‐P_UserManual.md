@@ -164,3 +164,12 @@ double acValue = double.Parse(parts[1], System.Globalization.NumberStyles.Float)
 [執行緒與行程比較.pdf](https://github.com/user-attachments/files/25673563/default.pdf)
 
 <img width="576" height="661" alt="image" src="https://github.com/user-attachments/assets/109afae6-1bbb-45f6-ad76-a2d63b721925" />
+
+
+<img width="644" height="733" alt="image" src="https://github.com/user-attachments/assets/1c34d018-8716-4d82-b230-5e40937e465b" />
+
+ UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 11040). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+
+image 1/1 /home/wayneyang/Public/python/my_research_app/peppers.png: 480x640 1 orange, 47.7ms
+Speed: 2.0ms preprocess, 47.7ms inference, 1.0ms postprocess per image at shape (1, 3, 480, 640)
